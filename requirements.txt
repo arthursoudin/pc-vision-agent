@@ -1,0 +1,6 @@
+Pillow>=10.0.0
+mss>=9.0.1
+numpy>=1.26.0
+opencv-python>=4.9.0
+pytesseract>=0.3.10
+uiautomation>=2.0.18
